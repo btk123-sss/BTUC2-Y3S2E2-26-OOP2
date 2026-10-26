@@ -1,0 +1,15 @@
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\bin\Debug\net10.0\Object1.exe
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\bin\Debug\net10.0\Object1.deps.json
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\bin\Debug\net10.0\Object1.runtimeconfig.json
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\bin\Debug\net10.0\Object1.dll
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\bin\Debug\net10.0\Object1.pdb
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.GeneratedMSBuildEditorConfig.editorconfig
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.AssemblyInfoInputs.cache
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.AssemblyInfo.cs
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.csproj.CoreCompileInputs.cache
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.sourcelink.json
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.dll
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\refint\Object1.dll
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.pdb
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.genruntimeconfig.cache
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\ref\Object1.dll

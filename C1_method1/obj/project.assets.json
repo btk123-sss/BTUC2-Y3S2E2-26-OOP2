@@ -168,11 +168,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\desk-tm\\Coding\\Csharp\\2026\\U2E2-OOP-2\\Chapter1\\C1_method1\\C1_method1.csproj",
+      "projectUniqueName": "D:\\desk-tm\\Coding\\Csharp\\2026\\U2E2-OOP-CS-2\\C1_method1\\C1_method1.csproj",
       "projectName": "C1_method1",
-      "projectPath": "D:\\desk-tm\\Coding\\Csharp\\2026\\U2E2-OOP-2\\Chapter1\\C1_method1\\C1_method1.csproj",
+      "projectPath": "D:\\desk-tm\\Coding\\Csharp\\2026\\U2E2-OOP-CS-2\\C1_method1\\C1_method1.csproj",
       "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
-      "outputPath": "D:\\desk-tm\\Coding\\Csharp\\2026\\U2E2-OOP-2\\Chapter1\\C1_method1\\obj\\",
+      "outputPath": "D:\\desk-tm\\Coding\\Csharp\\2026\\U2E2-OOP-CS-2\\C1_method1\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config",
