@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 namespace Object1
 {
-    public class Employee
+    public class Employee : IComparable
     {
         private int idNumber;
         string? title;
@@ -62,6 +62,11 @@ namespace Object1
         public void AssignTitle(string title)
         {
             this.title = title;
+        }
+
+        int IComparable.CompareTo(object? obj)
+        {
+            throw new NotImplementedException();
         }
 
     }

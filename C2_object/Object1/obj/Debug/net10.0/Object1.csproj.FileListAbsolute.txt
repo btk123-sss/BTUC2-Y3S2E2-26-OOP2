@@ -13,3 +13,5 @@ D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\
 D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.pdb
 D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.genruntimeconfig.cache
 D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\ref\Object1.dll
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\bin\Debug\net10.0\Object1.runtimeconfig.dev.json
+D:\desk-tm\Coding\Csharp\2026\U2E2-OOP-CS-2\C2_object\Object1\obj\Debug\net10.0\Object1.csproj.Up2Date
